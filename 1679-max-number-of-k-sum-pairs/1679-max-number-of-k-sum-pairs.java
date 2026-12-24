@@ -6,16 +6,15 @@ class Solution {
         int right = nums.length -1 ;
         int count = 0 ;
 
-        while (left < right ){
-            int sum = nums[left] + nums[right] ;
-            if (sum == k ){
+        while (left < right){
+            if ((nums[left] + nums[right]) == k){
                 left++;
                 right--;
                 count++;
-            }else if (sum < k){
+            }else if ((nums[left] + nums[right]) < k){
                 left++;
-            }else{
-                right-- ;
+            }else {
+                right--;
             }
         }
         return count ;
